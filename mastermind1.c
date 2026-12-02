@@ -12,7 +12,7 @@ int main(void)
 	{
 		codigo[i] = rand() % 2;
 	}
-	printf("Diz l· os n˙meros (0 ou 1) que achas que s„o os corretos:\n");
+	printf("Diz l√° os n√∫meros (0 ou 1) que achas que s√£o os corretos:\n");
 	do {
 		digitoscertos = 0;
 		respostas = 0;
@@ -25,8 +25,8 @@ int main(void)
 			}
 		}
 		tentativas++;
-		printf("Acertaste em %d digitos\n", digitoscertos);
+		printf("Acertaste em %d d√≠gitos\n", digitoscertos);
 	} while (digitoscertos != 4);
-	printf("ParabÈns, acertaste em %d tentativas!\n", tentativas);
+	printf("Parab√©ns, acertaste em %d tentativas!\n", tentativas);
 	return 0;
 }
